@@ -1,6 +1,6 @@
 {
-  "core": "0.5.1",
-  "released": "2026-10-22",
+  "core": "0.5.2",
+  "released": "2026-11-03",
   "security": false,
-  "note": "A site's `prettier.config.mjs` (managed) names its settings before exporting them, so the site's lint (`import/no-anonymous-default-export`) passes."
+  "note": "Cookie banner: a new \"Always show the banner\" switch in Settings › Privacy and cookies."
 }
