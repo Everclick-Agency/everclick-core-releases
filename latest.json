@@ -1,6 +1,6 @@
 {
-  "core": "0.5.2",
-  "released": "2026-11-03",
-  "security": false,
-  "note": "Cookie banner: a new \"Always show the banner\" switch in Settings › Privacy and cookies."
+  "core": "0.5.3",
+  "released": "2026-11-26",
+  "security": true,
+  "note": "Security update: Node.js runtime. Update soon."
 }
